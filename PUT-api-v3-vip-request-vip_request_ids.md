@@ -1,4 +1,4 @@
-# Updates list of vip request in equipments
+# Update list of vip request in equipments
 
 URL:
 <pre><code>/api/v3/vip-request/(vip_request_ids)/</pre></code>
