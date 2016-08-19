@@ -68,15 +68,22 @@ Param decode
 ### Exemple with IDs:
 
 URL:
-<pre><code>/api/v3/vip-request/1;5/</pre></code>
+<pre><code>/api/v3/vip-request/1;5/</code></pre>
 Return vips request with id 1 and 5
-<pre><code>{"vips": [{"id":1,...},{"id":5,... }]}</pre></code>
+<pre><code>{"vips": [{"id":1,...},{"id":5,... }]}</code></pre>
 
 ## Return list of vip request by dict
 
+URL:
+<pre><code>/api/v3/vip-request/</code></pre>
+GET Param:
+<pre><code>search</code></pre>
+Example:
+<pre><code>/api/v3/vip-request/?search=(dict encoded)</code></pre>
+
 ### Exemple with dict:
 
-Using dict
+Search server pools where the ipv4 "192.168.x.x" and are created,or the ipv4 "x.168.17.x" and are not created.
 <pre><code>{
     "extends_search": [{
         "ipv4__oct1": "192",
@@ -96,6 +103,11 @@ Using dict
 }</code></pre>
 
 URL encoded:
-<pre><code>
-/api/v3/vip-request/1/?search=%7B%22extends_search%22%3A%2F%2F%5B%7B%22ipv4__oct1%22%22192%22%2C%22ipv4__oct2%22%3A%22168%22%2C%22created%22%3Atrue%7D%2C%7B%22ipv4__oct2%22%3A%22168%22%2C%22ipv4__oct3%22%3A%2217%22%2C%22created%22%3Afalse%7D%5D%2C%22start_record%22%3A0%2C%22custom_search%22%3A%22%22%2C%22end_record%22%3A25%2C%22asorting_cols%22%3A%5B%5D%2C%22searchable_columns%22%3A%5B%5D%7D%7D
+<pre><code>/api/v3/vip-request/1/?search=%7B%22extends_search%22%3A%2F%2F%5B%7B%22ipv4__oct1%22%22192%22%2C%22ipv4__oct2%22%3A%22168%22%2C%22created%22%3Atrue%7D%2C%7B%22ipv4__oct2%22%3A%22168%22%2C%22ipv4__oct3%22%3A%2217%22%2C%22created%22%3Afalse%7D%5D%2C%22start_record%22%3A0%2C%22custom_search%22%3A%22%22%2C%22end_record%22%3A25%2C%22asorting_cols%22%3A%5B%5D%2C%22searchable_columns%22%3A%5B%5D%7D%7D
 </pre></code>
+
+return list of vips request with property "total"
+<pre><code>{
+    "total": (interger),
+    "vips": [..]
+}</pre></code>
