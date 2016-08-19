@@ -45,6 +45,5 @@ Request body:
     },..]
 }</code></pre>
 
-
 URL Examples:
 <pre><code>/api/v3/vip-request/1/</code></pre>
