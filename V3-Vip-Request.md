@@ -1,4 +1,5 @@
-* GET /api/v3/vip-request/(vip_request_ids)/
+* [[GET /api/v3/vip-request/(vip_request_ids)/|https://github.com/globocom/GloboNetworkAPI/wiki/GET-api-v3-vip-request-vip_request_ids]]
+* [[POST /api/v3/vip-request/|https://github.com/globocom/GloboNetworkAPI/wiki/POST-api-v3-vip-request]]
 * POST /api/v3/vip-request/
 * PUT /api/v3/vip-request/(vip_request_ids)/
 * DELETE /api/v3/vip-request/(vip_request_ids)/
