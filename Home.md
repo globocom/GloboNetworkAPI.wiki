@@ -1,1 +1,1 @@
-Welcome to the GloboNetworkAPI wiki!
+[API V3](https://github.com/globocom/GloboNetworkAPI/wiki/V3)
