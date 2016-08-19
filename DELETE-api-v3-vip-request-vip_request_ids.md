@@ -1,4 +1,4 @@
-# Delete list of vip request
+# Delete list of vip request in database
 
 URL:
 <pre><code>/api/v3/vip-request/[vip_request_ids]/</code></pre>
