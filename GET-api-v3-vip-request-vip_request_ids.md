@@ -81,7 +81,7 @@ URL encoded:
     },..]
 }</code></pre>
 
-Return list of vips request and property "total" 
+List of vips request, when used "search", return property "total" 
 <pre><code>{
     "total": [interger],
     "vips": [..]
