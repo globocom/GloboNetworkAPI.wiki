@@ -1,3 +1,9 @@
+# Creates list of vip request
+
+URL:
+<pre><code>/api/v3/vip-request/(vip_request_ids)/</pre></code>
+
+Request body:
 <pre><code>{
     "vips": [{
         "business": (string),
