@@ -5,62 +5,62 @@
 ### Response body:
 <pre><code>{
     "vips": [{
-        "business": (string),
-        "created": (boolean),
-        "environmentvip": (environmentvip_id),
-        "id": (vip_id),
-        "ipv4": (ipv4_id),
-        "ipv6": (ipv6_id),
-        "name": (string),
+        "business": [string],
+        "created": [boolean],
+        "environmentvip": [environmentvip_id],
+        "id": [vip_id],
+        "ipv4": [ipv4_id],
+        "ipv6": [ipv6_id],
+        "name": [string],
         "options": {
-            "cache_group": (optionvip_id),
-            "persistence": (optionvip_id),
-            "timeout": (optionvip_id),
-            "traffic_return": (optionvip_id)
+            "cache_group": [optionvip_id],
+            "persistence": [optionvip_id],
+            "timeout": [optionvip_id],
+            "traffic_return": [optionvip_id]
         },
         "ports": [{
-            "id": (vip_port_id),
+            "id": [vip_port_id],
             "options": {
-                "l4_protocol": (optionvip_id),
-                "l7_protocol": (optionvip_id)
+                "l4_protocol": [optionvip_id],
+                "l7_protocol": [optionvip_id]
             },
             "pools": [{
-                    "l7_rule": (optionvip_id),
-                    "l7_value": (string),
-                    "order": (interger),
-                    "server_pool": (server_pool_id)
+                    "l7_rule": [optionvip_id],
+                    "l7_value": [string],
+                    "order": [interger],
+                    "server_pool": [server_pool_id]
                 },..],
-            "port": (integer)
+            "port": [integer]
             },..],
-        "service": (string)
+        "service": [string]
     },..]
 }</code></pre>
 
 Param decode
 <pre><code>{
     "extends_search": [{
-        "ipv4__oct1": (ipv4__oct1),
-        "ipv4__oct2": (ipv4__oct2),
-        "ipv4__oct3": (ipv4__oct3),
-        "ipv4__oct4": (ipv4__oct4),
-        "ipv6__block1__iexact": (ipv6_block1),
-        "ipv6__block2__iexact": (ipv6_block2),
-        "ipv6__block3__iexact": (ipv6_block3),
-        "ipv6__block4__iexact": (ipv6_block4),
-        "ipv6__block5__iexact": (ipv6_block5),
-        "ipv6__block6__iexact": (ipv6_block6),
-        "ipv6__block7__iexact": (ipv6_block7),
-        "ipv6__block8__iexact": (ipv6_block8),
-        "created": (boolean),
+        "ipv4__oct1": [ipv4__oct1],
+        "ipv4__oct2": [ipv4__oct2],
+        "ipv4__oct3": [ipv4__oct3],
+        "ipv4__oct4": [ipv4__oct4],
+        "ipv6__block1__iexact": [ipv6_block1],
+        "ipv6__block2__iexact": [ipv6_block2],
+        "ipv6__block3__iexact": [ipv6_block3],
+        "ipv6__block4__iexact": [ipv6_block4],
+        "ipv6__block5__iexact": [ipv6_block5],
+        "ipv6__block6__iexact": [ipv6_block6],
+        "ipv6__block7__iexact": [ipv6_block7],
+        "ipv6__block8__iexact": [ipv6_block8],
+        "created": [boolean],
     }],
-    "start_record": (interger),
-    "custom_search": "(string)",
-    "end_record": (interger),
-    "asorting_cols": [(string),..],
-    "searchable_columns": [(string),..]
+    "start_record": [interger],
+    "custom_search": "[string]",
+    "end_record": [interger],
+    "asorting_cols": [[string],..],
+    "searchable_columns": [[string],..]
 }
 :return list of vips request with property "total"
-{"total": (interger),
+{"total": [interger],
     "vips": [..]
 }</code></pre>
 
@@ -77,9 +77,9 @@ Return vips request with id 1 and 5
 URL:
 <pre><code>/api/v3/vip-request/</code></pre>
 GET Param:
-<pre><code>search</code></pre>
+<pre><code>search=[dict encoded]</code></pre>
 Example:
-<pre><code>/api/v3/vip-request/?search=(dict encoded)</code></pre>
+<pre><code>/api/v3/vip-request/?search=[dict encoded]</code></pre>
 
 ### Exemple with dict:
 
@@ -108,6 +108,6 @@ URL encoded:
 
 Return list of vips request and property "total" 
 <pre><code>{
-    "total": (interger),
+    "total": [interger],
     "vips": [..]
 }</pre></code>
