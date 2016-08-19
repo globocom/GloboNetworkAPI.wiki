@@ -1,38 +1,42 @@
 # Creates list of vip request
 
 URL:
-<pre><code>/api/v3/vip-request/(vip_request_ids)/</pre></code>
+<pre><code>/api/v3/vip-request/</pre></code>
 
 Request body:
 <pre><code>{
     "vips": [{
-        "business": (string),
-        "created": (boolean),
-        "environmentvip": (environmentvip_id),
-        "id": (vip_id),
-        "ipv4": (ipv4_id),
-        "ipv6": (ipv6_id),
-        "name": (string),
+        "business": [string],
+        "created": [boolean],
+        "environmentvip": [environmentvip_id],
+        "id": [vip_id],
+        "ipv4": [ipv4_id],
+        "ipv6": [ipv6_id],
+        "name": [string],
         "options": {
-            "cache_group": (optionvip_id),
-            "persistence": (optionvip_id),
-            "timeout": (optionvip_id),
-            "traffic_return": (optionvip_id)
+            "cache_group": [optionvip_id],
+            "persistence": [optionvip_id],
+            "timeout": [optionvip_id],
+            "traffic_return": [optionvip_id]
         },
         "ports": [{
-            "id": (vip_port_id),
+            "id": [vip_port_id],
             "options": {
-                "l4_protocol": (optionvip_id),
-                "l7_protocol": (optionvip_id)
+                "l4_protocol": [optionvip_id],
+                "l7_protocol": [optionvip_id]
             },
             "pools": [{
-                    "l7_rule": (optionvip_id),
-                    "l7_value": (string),
-                    "order": (interger),
-                    "server_pool": (server_pool_id)
+                    "l7_rule": [optionvip_id],
+                    "l7_value": [string],
+                    "order": [interger],
+                    "server_pool": [server_pool_id]
                 },..],
-            "port": (integer)
+            "port": [integer]
             },..],
-        "service": (string)
+        "service": [string]
     },..]
 }</code></pre>
+
+
+URL Example:
+<pre><code>/api/v3/vip-request/</code></pre>
